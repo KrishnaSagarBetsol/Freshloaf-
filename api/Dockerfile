@@ -6,4 +6,5 @@ COPY app.py .
 RUN useradd -r appuser
 USER appuser
 EXPOSE 5000
+HEALTHCHECK CMD python -c "import urllib.request; urllib.request.urlopen('http://localhost:5000/health')"
 CMD ["python", "app.py"]
