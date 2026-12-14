@@ -1,6 +1,5 @@
 # FreshLoaf order board
-Two containers: a Flask API (port 5000, internal only)
-and an nginx web page that shows the orders.
+Two containers: a Flask API and an nginx web page that shows the orders.
  
 ## Run it (Podman)
 ```
